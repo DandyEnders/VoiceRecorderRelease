@@ -1,0 +1,13 @@
+{
+  "beta": {
+    "version": "0.12.1-schedule",
+    "windows": {
+      "url": "win/VoiceRecorder-0.12.1-schedule.exe",
+      "sha256": "abe4822cc3d2424f83256645f8fab2f52fad0de16d2fc8deae94fa158336ea50"
+    },
+    "mac": {
+      "url": "mac/VoiceRecorder-mac-0.12.1-schedule.zip",
+      "sha256": "fc903a7388cf7daaa3b0af44dc7697bbe7703198bda52db0523b8990874ef429"
+    }
+  }
+}
